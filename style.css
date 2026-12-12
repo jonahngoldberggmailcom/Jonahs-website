@@ -1,7 +1,11 @@
 /* Smooth scrolling */
 html {
   scroll-behavior: smooth;
-  scroll-padding-top:60px;
+  scroll-padding-top:100px;
+}
+
+.page-header {
+  scroll-margin-top: 20px;
 }
 
 /* Video or image at top full width */
