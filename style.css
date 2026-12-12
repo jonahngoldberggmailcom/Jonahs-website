@@ -1,6 +1,7 @@
 /* Smooth scrolling */
 html {
   scroll-behavior: smooth;
+  scroll-padding-top:60px;
 }
 
 /* Video or image at top full width */
