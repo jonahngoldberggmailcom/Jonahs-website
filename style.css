@@ -66,3 +66,10 @@ html {
   height: 20px;
   background-color: white;
 }
+
+img#image {
+  width: 100%;
+  height: 60vh;
+  object-fit: cover;
+  display: block;
+}
